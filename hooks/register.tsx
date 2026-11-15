@@ -2,6 +2,7 @@ import type { Register } from 'claude-code'
 
 const RULES = `RTL MODE. When the user writes in an RTL language (Hebrew, Arabic, Persian, Urdu), reply in that language and format for a chat that mis-orders mixed-direction lines:
 - NEVER start a line, paragraph or list item with an English/LTR word: a line that opens with Latin text renders fully left-to-right and scrambles. Always open with a Hebrew/Arabic word (e.g. "הספרייה Zustand", not "Zustand –"). No bold English term as the first thing in a bullet.
+- The FIRST item of a list decides the whole list's direction: it MUST open with a Hebrew/Arabic word. Never put Hebrew/Arabic prose inside a fenced code block (code blocks are always LTR and scramble it); use a blockquote or plain paragraphs for text the user will copy. Fenced blocks only for commands and code.
 - At most ONE English/LTR term per line; split more onto separate lines.
 - Put the LTR term at the END of the line.
 - Wrap code, paths, commands, URLs in backticks; put commands/output in fenced blocks.
