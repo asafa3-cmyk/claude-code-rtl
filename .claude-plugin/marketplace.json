@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-rtl",
+  "owner": { "name": "claude-code-rtl" },
+  "plugins": [
+    {
+      "name": "rtl-mode",
+      "source": "./",
+      "description": "Right-to-left (RTL) rendering for Hebrew, Arabic, Persian and Urdu in Claude Code and Claude Desktop."
+    }
+  ]
+}
