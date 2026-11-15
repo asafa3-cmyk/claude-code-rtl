@@ -1,7 +1,20 @@
 {
   "name": "rtl-mode",
   "version": "0.1.0",
-  "description": "RTL support for Claude Code: Hebrew, Arabic, Persian and Urdu messages render right-to-left, per paragraph. Toggle with /rtl.",
+  "description": "RTL mode for Claude Code & Claude Desktop: Hebrew, Arabic, Persian and Urdu replies come out right-to-left and un-scrambled. Toggle with /rtl.",
   "license": "MIT",
-  "keywords": ["rtl", "right-to-left", "hebrew", "arabic", "persian", "farsi", "urdu", "bidi", "i18n", "claude-code", "claude-desktop", "עברית"]
+  "keywords": [
+    "rtl",
+    "right-to-left",
+    "hebrew",
+    "arabic",
+    "persian",
+    "farsi",
+    "urdu",
+    "bidi",
+    "i18n",
+    "claude-code",
+    "claude-desktop",
+    "עברית"
+  ]
 }
