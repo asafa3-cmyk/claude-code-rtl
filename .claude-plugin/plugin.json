@@ -1,6 +1,6 @@
 {
   "name": "rtl-mode",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "RTL mode for Claude Code & Claude Desktop: Hebrew, Arabic, Persian and Urdu replies come out right-to-left and un-scrambled. Toggle with /rtl.",
   "license": "MIT",
   "keywords": [
